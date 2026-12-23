@@ -1,0 +1,54 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.container {
+    width: 95%;
+    height: 160px;
+    border: 1px solid black;
+    padding: 5px;
+    margin: auto;
+}
+
+.heading {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.heading span {
+    display: inline;
+    color: red;
+}
+
+.first-row a {
+    display: inline-block;
+    float: left;
+    background-color: lightblue;
+    color: black;
+    padding: 7px;
+    margin-right: 5px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.second-row {
+    clear: both;
+    padding-top: 8px;
+}
+
+.second-row a {
+    display: inline-block;
+    float: left;
+    background-color: lightgreen;
+    color: black;
+    padding: 7px;
+    margin-right: 5px;
+    text-decoration: none;
+    font-size: 13px;
+}
